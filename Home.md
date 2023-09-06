@@ -20,7 +20,7 @@ Welcome to the cosmopolitan wiki!
 - o//third_party/sed/sed.com: Portable sed text processor
 - o//third_party/tidy/tidy.com: tidy and pretty-print XML/HTML/XHTML
 - o//tool/lambda/lambda.com: [Binary Lambda Calculus processor](https://justine.lol/lambda/), user-friendly
-- o//tool/lambda/tromp.com: John Tromp's [obfuscated Lambda calculus processor submitted to IOCCC 2012](https://www.ioccc.org/2012/tromp/hint.html) 
+- o//tool/lambda/tromp.com: John Tromp's [obfuscated Lambda calculus processor submitted to IOCCC 2012](https://www.ioccc.org/2012/tromp/hint.html)
 - o//tool/plinko/plinko.com: aggressively over-optimized Lisp interpreter. May require changing security settings on your distro.
 
 ### Compilers
@@ -35,7 +35,7 @@ Welcome to the cosmopolitan wiki!
 - o//tool/build/pledge.com: [User-friendly per-program capability sandboxing](https://justine.lol/pledge/) for Linux systems
 - o//tool/build/unveil.com: [User-friendly per-program filesystem sandboxing](https://justine.lol/pledge/) for Linux systems
 - o//tool/build/mktemper.com: stronger mktemp for shell scripts
-- o//tool/build/sha256sum.com
+- o//tool/build/sha256sum.com: SHA256 hash given files. Faster than coreutils
 - o//examples/getrandom.com: examine various sources of randomness (or not-so-randomness)
 
 ### Build Tools
@@ -77,42 +77,42 @@ Welcome to the cosmopolitan wiki!
 
 ### Network
 
-- o//tool/net/redbean.com
-- o//tool/net/redbean-demo.com
-- o//tool/net/redbean-original.com
-- o//tool/net/redbean-static.com
-- o//tool/net/redbean-unsecure.com
-- o//tool/curl/curl.com
-- o//examples/nc.com
-- o//examples/whois.com
-- o//examples/wall.com
-- o//third_party/finger/finger.com
-- o//tool/net/dig.com
+- o//tool/net/redbean.com: [webserver with Readline REPL, embedded Lua, SQLite, and ZIP storage](https://justine.lol/redbean2/)
+- o//tool/net/redbean-demo.com: Redbean feature demo for your examination
+- o//tool/net/redbean-static.com: Redbean without extra features like REPL, Lua, SQLite, etc
+- o//tool/net/redbean-unsecure.com: Redbean without TLS
+- o//tool/net/redbean-original.com: Redbean without extras or TLS
+- o//tool/curl/curl.com: [fetch web documents](https://www.man7.org/linux/man-pages/man1/curl.1.html)
+- o//examples/nc.com: [netcat connection utility](https://linux.die.net/man/1/nc)
+- o//examples/whois.com: [get info about DNS names](https://manpages.org/whois)
+- o//examples/wall.com: [broadcast a message to all terminals](https://manpages.org/wall)
+- o//third_party/finger/finger.com: [get info about UNIX users](https://manpages.org/finger)
+- o//tool/net/dig.com: [print DNS request results](https://linux.die.net/man/1/dig)
 
 ### IPv4.Games
 
-- o//net/turfwar/turfwar.com
+- o//net/turfwar/turfwar.com: [make HTTP requests to claim land](https://ipv4.games/)
 - o//net/turfwar/turfbean.com
+- o//net/turfwar/blackholed.com: ip-tables firewall open to ban requests from unpriviledged apps. `blackholed.com -h` for more info
 - o//net/turfwar/blackhole.com
-- o//net/turfwar/blackholed.com
 
 ### Machine Learning
 
-- o//third_party/ggml/llama.com
-- o//third_party/ggml/quantize.com
-- o//third_party/ggml/perplexity.com
-- o//third_party/radpajama/radpajama.com
+- o//third_party/ggml/llama.com: port of [ggml's excellent llama.cpp](https://github.com/ggerganov/llama.cpp)
+- o//third_party/ggml/quantize.com: quantize LLM models
+- o//third_party/ggml/perplexity.com: analyze perplexity of LLM models
+- o//third_party/radpajama/radpajama.com: port of ggml to the open source RedPajama LLM. [Original repo](https://github.com/togethercomputer/redpajama.cpp)
 - o//third_party/radpajama/radpajama-chat.com
 - o//third_party/radpajama/radpajama-copy.com
 - o//third_party/radpajama/radpajama-quantize.com
 
 ### Graphics
 
-- o//tool/viz/printimage.com
-- o//tool/viz/printvideo.com
-- o//tool/viz/derasterize.com
-- o//tool/viz/printansi.com
-- o//examples/img.com
+- o//tool/viz/printimage.com: [print images to the terminal](https://justine.lol/printimage.html)
+- o//tool/viz/printvideo.com: [print videos to the terminal](https://justine.lol/printvideo.html)
+- o//tool/viz/derasterize.com: TODO
+- o//tool/viz/printansi.com: print images to the terminal without Unicode
+- o//examples/img.com: quickly generate HTML img tags for a given image
 
 ### Shell Scripting
 
