@@ -264,7 +264,7 @@ with shell scripting utilities across different operating systems.
 | o//tool/viz/fliphex.com | Returns the negative of a number as a signed 32-bit integer in hex |
 | o//tool/viz/fontspace.com | Visualizes how much of the Unicode character space is defined by a font |
 | o//tool/viz/generatetortureimage.com | Generates a 1920x1080 yellow/blue checkerboard pattern image |
-| o//tool/viz/getglyph.com | Print a list of all available Unicode codepoints in a TrueType font |
+| o//tool/viz/getglyph.com | Print a list of all available Unicode codepoints in a TrueType font, or print a glyph from a font to the terminal. |
 | o//tool/viz/od16.com | Print binary as signed 16-bit decimal numbers |
 | o//tool/viz/printdos2errno.com | |
 | o//tool/viz/tailf.com | Reads a file as it grows, but with a lower poll rate than `tail -f`. |
