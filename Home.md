@@ -20,7 +20,7 @@ Welcome to the cosmopolitan wiki!
 - o//third_party/sed/sed.com: Portable sed text processor
 - o//third_party/tidy/tidy.com: tidy and pretty-print XML/HTML/XHTML
 - o//tool/lambda/lambda.com: [Binary Lambda Calculus processor](https://justine.lol/lambda/), user-friendly
-- o//tool/lambda/tromp.com: TODO
+- o//tool/lambda/tromp.com: TODO 
 - o//tool/plinko/plinko.com: aggressively over-optimized Lisp interpreter. May require changing security settings on your distro.
 
 ### Compilers
@@ -70,10 +70,10 @@ Welcome to the cosmopolitan wiki!
 
 ### Shells
 
-- o//examples/cosh.com
-- o//tool/build/cocmd.com
-- o//examples/picol.com
-- o//examples/unbourne.com (no windows yet)
+- o//tool/build/cocmd.com: extremely small Bash command executor, good for linking into exec-heavy programs
+- o//examples/cosh.com: shell powered by cocmd.com. Runs on Unix and Windows, includes Readline-style shortcuts
+- o//examples/picol.com: [a tiny Tcl shell](http://oldblog.antirez.com/post/picol.html)
+- o//examples/unbourne.com (no windows yet): a Unix shell based off the Debian Almquist Shell (dash)
 
 ### Network
 
