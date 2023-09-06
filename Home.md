@@ -153,20 +153,21 @@ with shell scripting utilities across different operating systems.
 | o//tool/decode/base64.com | Encodes or decodes Base64 data from standard input. |
 
 ### Binary Analysis
+<!-- Note: Replace description for bf.com -->
 | Path | Description |
 |------|-------------|
-| o//tool/viz/memzoom.com | |
-| o//tool/decode/ent.com | |
-| o//tool/decode/elf.com | |
-| o//tool/decode/pe2.com | |
-| o//tool/decode/macho.com | |
-| o//tool/decode/ar.com | |
-| o//tool/decode/zip.com | |
-| o//tool/viz/bf.com | |
-| o//tool/viz/bing.com | |
-| o//tool/viz/fold.com | |
-| o//tool/decode/x86opinfo.com | |
-| o//tool/viz/unbing.com | |
+| o//tool/viz/memzoom.com | Interactive live process memory viewer |
+| o//tool/decode/ent.com | File entropy calculator |
+| o//tool/decode/elf.com | ELF metadata disassembler |
+| o//tool/decode/pe2.com | PE metadata disassembler |
+| o//tool/decode/macho.com | Apple Mach-O metadata disassembler |
+| o//tool/decode/ar.com | UNIX archive metadata disassembler |
+| o//tool/decode/zip.com | ZIP archive metadata disassembler |
+| o//tool/viz/bf.com | BingFold hexdump utility |
+| o//tool/viz/bing.com | Displays binaries as Unicode glyphs from [IBM code page 437](https://en.wikipedia.org/wiki/Code_page_437) |
+| o//tool/viz/fold.com | Folds text to a specific number of characters per line |
+| o//tool/decode/x86opinfo.com | Decodes a single x86 instruction. |
+| o//tool/viz/unbing.com | Reverses bing.com conversion |
 
 ### Informational Tools
 | Path | Description |
