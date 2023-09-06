@@ -250,7 +250,7 @@ with shell scripting utilities across different operating systems.
 | o//tool/build/helpop.com | Decodes geek operand notation from [ref.x86asm.net](http://ref.x86asm.net/). |
 | o//tool/build/lz4toasm.com | LZ4 content embedder. |
 | o//tool/build/symtab.com | ELF to symbol table file dump tool. |
-| o//tool/build/unbuffer.com | Buffers a command's output and only returns it once the command finishes. |
+| o//tool/build/unbuffer.com | Quick and dirty incomplete rewrite of the classic unix unbuffer command. Executes sub-command inside a PTY and pipes its standard i/o. Useful for teasing no-delay i/o out of a program that would otherwise use gigantic buffers. |
 | o//tool/build/unbundle.com | Decompresses files in `third_party/gcc` and prepares them for use in the build. |
 | o//tool/decode/hex.com | Converts binary data to hex. |
 | o//tool/decode/unhex.com | Hex to binary converter. |
