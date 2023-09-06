@@ -1,5 +1,7 @@
 Welcome to the cosmopolitan wiki!
 
+Beginners should check out the [FAQ](https://github.com/jart/cosmopolitan/wiki/FAQ).
+
 ## Tools
 
 ### Games
