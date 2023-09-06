@@ -123,29 +123,34 @@ Welcome to the cosmopolitan wiki!
 |------|-------------|
 | o//tool/viz/printimage.com | [printimage](https://justine.lol/printimage.html): prints images to the terminal |
 | o//tool/viz/printvideo.com | [printvideo](https://justine.lol/printvideo.html): plays videos in the terminal |
-| o//tool/viz/derasterize.com | Converts images to Unicode ANSI art |
+| o//tool/viz/derasterize.com | Convert images to Unicode ANSI art |
 | o//tool/viz/printansi.com | Print images to the terminal without Unicode |
 | o//examples/img.com | Quickly generate HTML img tags for a given image |
 
 ### Shell Scripting
+Except for `tr`, all of the below tools are tiny versions of what you'd usually find in an UNIX system
+and lack a lot of functionality that enhances interactive use - for example, `chmod.com` only accepts octal modes
+instead of friendlier syntax like `a+x`.
+While these tools are generally meant to be used by the build process, you are free to use them as a way to avoid inconsistencies
+with shell scripting utilities across different operating systems.
 | Path | Description |
 |------|-------------|
-| o//third_party/tr/tr.com | |
-| o//examples/seq.com | |
-| o//tool/build/chmod.com | |
-| o//tool/build/touch.com | |
-| o//tool/build/mv.com | |
-| o//tool/build/cp.com | |
-| o//tool/build/pwd.com | |
-| o//tool/build/rm.com | |
-| o//tool/build/dd.com | |
-| o//tool/build/echo.com | |
-| o//tool/build/false.com | |
-| o//tool/build/summy.com | |
-| o//tool/build/mkdir.com | |
-| o//tool/build/printf.com | |
-| o//examples/nanosleep.com | |
-| o//tool/decode/base64.com | |
+| o//third_party/tr/tr.com | NetBSD `tr`: change or delete characters from a text stream |
+| o//examples/seq.com | Print number sequences. |
+| o//tool/build/chmod.com | Change POSIX file mode bits. |
+| o//tool/build/touch.com | Update file modification timestamps or creates files. |
+| o//tool/build/mv.com | Move files. |
+| o//tool/build/cp.com | Copy files. |
+| o//tool/build/pwd.com | Get the current working directory. |
+| o//tool/build/rm.com | Delete files. |
+| o//tool/build/dd.com | Extract parts of files. |
+| o//tool/build/echo.com | Print text to standard output or stderr. |
+| o//tool/build/false.com | Return an exit code of 1. |
+| o//tool/build/summy.com | Sum integers provided one per line over standard input. |
+| o//tool/build/mkdir.com | Create directories. |
+| o//tool/build/printf.com | Output strings formatted with `printf`. |
+| o//examples/nanosleep.com | Sleeps for a specified amount of time. |
+| o//tool/decode/base64.com | Encodes or decodes Base64 data from standard input. |
 
 ### Binary Analysis
 | Path | Description |
