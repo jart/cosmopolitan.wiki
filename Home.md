@@ -110,7 +110,7 @@ Welcome to the cosmopolitan wiki!
 ### Machine Learning
 | Path | Description |
 |------|-------------|
-| o//third_party/ggml/llama.com | [llama.cpp](https://github.com/ggerganov/llama.cpp): allows interacting with LLaMA-based large language models |
+| o//third_party/ggml/llama.com | fork of [llama.cpp](https://github.com/ggerganov/llama.cpp): allows interacting with LLaMA-based large language models |
 | o//third_party/ggml/quantize.com | Quantize LLM models |
 | o//third_party/ggml/perplexity.com | Measure perplexity of LLM models |
 | o//third_party/radpajama/radpajama.com | fork of [redpajama.cpp](https://github.com/togethercomputer/redpajama.cpp): llama.cpp with RedPajama LLM support |
