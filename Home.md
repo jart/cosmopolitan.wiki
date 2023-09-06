@@ -12,7 +12,7 @@ Welcome to the cosmopolitan wiki!
 ### Languages
 
 - [o//third_party/python/python.com](https://github.com/jart/cosmopolitan/wiki/python.com)
-- o//third_party/quickjs/qjs.com: QuickJS Javascript interpreter
+- [o//third_party/quickjs/qjs.com](https://github.com/jart/cosmopolitan/wiki/qjs.com): QuickJS Javascript interpreter
 - o//third_party/make/make.com: [Landlock Make](https://justine.lol/make/), GNU Make with Makefile-determined process sandboxing
 - o//third_party/lua/lua.com: Lua 5.4.3, can be turned into your own CLI app with Redbean-style ZIP magic
 - o//third_party/sqlite3/sqlite3.com: SQLite3 database client/manager
