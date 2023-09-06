@@ -22,8 +22,6 @@ Welcome to the cosmopolitan wiki!
 | [o//third_party/awk/awk.com](https://github.com/jart/cosmopolitan/wiki/awk.com) | [One true awk](https://github.com/onetrueawk/awk): Portable `awk` text processor |
 | o//third_party/sed/sed.com | [NetBSD sed](https://github.com/jart/cosmopolitan/blob/master/third_party/sed/README.cosmo): Portable sed text processor |
 | o//third_party/tidy/tidy.com | [HTACG Tidy](https://github.com/htacg/tidy-html5/): tidy and pretty-print XML/HTML/XHTML |
-| o//tool/lambda/lambda.com | [Binary Lambda Calculus processor](https://justine.lol/lambda/): user-friendly version |
-| o//tool/lambda/tromp.com | John Tromp's [obfuscated Lambda calculus processor submitted to IOCCC 2012](https://www.ioccc.org/2012/tromp/hint.html) |
 | o//tool/plinko/plinko.com | plinko: aggressively over-optimized Lisp interpreter. May require changing security settings on your distro. |
 
 ### Compilers
@@ -225,6 +223,16 @@ with shell scripting utilities across different operating systems.
 | o//examples/walk.com | Demonstration of directory walking. |
 | o//examples/greenbean.com | Massively multi-threaded demonstration web server from scratch |
 
+### Binary lambda calculus
+| Path | Description |
+|------|-------------|
+| o//tool/lambda/lambda.com | [Binary Lambda Calculus processor](https://justine.lol/lambda/): user-friendly version |
+| o//tool/lambda/tromp.com | John Tromp's [obfuscated Lambda calculus processor submitted to IOCCC 2012](https://www.ioccc.org/2012/tromp/hint.html) |
+| o//tool/lambda/asc2bin.com | Converts ASCII binary to binary data. |
+| o//tool/lambda/blcdump.com | Dumps Binary Lambda Calculus as various notations. |
+| o//tool/lambda/bru2bin.com | Converts de Bruijn notation to ASCII binary |
+| o//tool/lambda/lam2bin.com | Converts lambda notation to ASCII binary |
+
 ### Unclassified
 | Path | Description |
 |------|-------------|
@@ -249,10 +257,6 @@ with shell scripting utilities across different operating systems.
 | o//tool/decode/mkwides.com | Converts Unicode "monospace widths" to bitsets. |
 | o//tool/decode/unhex.com | Hex to binary converter. |
 | o//tool/decode/word.com | Displays bytes as a binary word. |
-| o//tool/lambda/asc2bin.com | Converts ASCII binary to binary data. |
-| o//tool/lambda/blcdump.com | Dumps Binary Lambda Calculus as various notations. |
-| o//tool/lambda/bru2bin.com | Converts de Bruijn notation to ASCII binary |
-| o//tool/lambda/lam2bin.com | Converts lambda notation to ASCII binary |
 | o//tool/net/wb.com | HTTP(S) benchmark tool |
 | o//tool/viz/ascii2utf8.com | Convert ASCII combining markings to Unicode |
 | o//tool/viz/basicidea.com | Print an image to the terminal using the simplest implementation possible |
