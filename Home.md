@@ -255,7 +255,6 @@ with shell scripting utilities across different operating systems.
 | o//tool/viz/comma.com | |
 | o//tool/viz/double2int.com | |
 | o//tool/viz/dumphexc.com | Dumps standard input as a string with hex literals |
-| o//tool/viz/echoctl.com | |
 | o//tool/viz/fixconsole.com | Resets the Windows console |
 | o//tool/viz/fliphex.com | Returns the negative of a number as a signed 32-bit integer in hex |
 | o//tool/viz/fontspace.com | Visualizes how much of the Unicode character space is defined by a font |
