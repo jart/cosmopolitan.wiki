@@ -162,7 +162,6 @@ with shell scripting utilities across different operating systems.
 | o//tool/decode/macho.com | Apple Mach-O metadata disassembler |
 | o//tool/decode/ar.com | UNIX archive metadata disassembler |
 | o//tool/decode/zip.com | ZIP archive metadata disassembler |
-| o//tool/viz/bf.com | BingFold hexdump utility |
 | o//tool/viz/bing.com | Displays binaries as Unicode glyphs from [IBM code page 437](https://en.wikipedia.org/wiki/Code_page_437) |
 | o//tool/viz/fold.com | Folds text to a specific number of characters per line |
 | o//tool/decode/x86opinfo.com | Decodes a single x86 instruction. |
