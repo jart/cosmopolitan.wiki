@@ -20,7 +20,7 @@ Welcome to the cosmopolitan wiki!
 - o//third_party/sed/sed.com: Portable sed text processor
 - o//third_party/tidy/tidy.com: tidy and pretty-print XML/HTML/XHTML
 - o//tool/lambda/lambda.com: [Binary Lambda Calculus processor](https://justine.lol/lambda/), user-friendly
-- o//tool/lambda/tromp.com: TODO 
+- o//tool/lambda/tromp.com: John Tromp's [obfuscated Lambda calculus processor submitted to IOCCC 2012](https://www.ioccc.org/2012/tromp/hint.html) 
 - o//tool/plinko/plinko.com: aggressively over-optimized Lisp interpreter. May require changing security settings on your distro.
 
 ### Compilers
