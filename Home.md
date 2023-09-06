@@ -258,7 +258,7 @@ with shell scripting utilities across different operating systems.
 | o//tool/viz/echoctl.com | |
 | o//tool/viz/fixconsole.com | Resets the Windows console |
 | o//tool/viz/fliphex.com | Returns the negative of a number as a signed 32-bit integer in hex |
-| o//tool/viz/fontspace.com | |
+| o//tool/viz/fontspace.com | Visualizes how much of the Unicode character space is defined by a font |
 | o//tool/viz/generatetortureimage.com | Generates a 1920x1080 yellow/blue checkerboard pattern image |
 | o//tool/viz/getglyph.com | Print a list of all available Unicode codepoints in a TrueType font |
 | o//tool/viz/od16.com | Print binary as signed 16-bit decimal numbers |
