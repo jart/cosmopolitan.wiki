@@ -214,16 +214,21 @@ with shell scripting utilities across different operating systems.
 | o//examples/compress.com | Compresses data in zlib format. |
 | o//examples/decompress.com | Decompresses zlib format data. |
 
-### Unclassified
+### Demos
 | Path | Description |
 |------|-------------|
-| o//examples/time.com | Measures command execution time. Equivalent of [UNIX `time` command](https://www.man7.org/linux/man-pages/man1/time.1.html). |
 | o//examples/tls.com | Demonstration of thread local storage. Does not write any output. |
 | o//examples/ucontext-sigfpe-recovery.com | Demonstration of changing CPU state on signal delivery. |
 | o//examples/vga.com | Demonstration of baremetal VGA console text rendering. |
 | o//examples/vga2.com | Demonstration of baremetal program crash reporting. |
 | o//examples/vqsort.com | Demonstration of very fast array sorting using vectorized quicksort. |
 | o//examples/walk.com | Demonstration of directory walking. |
+| o//examples/greenbean.com | Massively multi-threaded demonstration web server from scratch |
+
+### Unclassified
+| Path | Description |
+|------|-------------|
+| o//examples/time.com | Measures command execution time. Equivalent of [UNIX `time` command](https://www.man7.org/linux/man-pages/man1/time.1.html). |
 | o//third_party/python/Parser/asdl_c.com | Generates C code from an [ASDL](http://asdl.sourceforge.net/) description. |
 | o//third_party/python/freeze.com | Packages Python code into C. |
 | o//third_party/python/hello.com | Prints `hello world`. |
