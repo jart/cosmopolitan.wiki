@@ -253,7 +253,6 @@ with shell scripting utilities across different operating systems.
 | o//tool/viz/basicidea.com | |
 | o//tool/viz/bin2asm.com | Dumps standard input as a GNU assembler .byte directive |
 | o//tool/viz/comma.com | |
-| o//tool/viz/double2int.com | |
 | o//tool/viz/dumphexc.com | Dumps standard input as a string with hex literals |
 | o//tool/viz/fixconsole.com | Resets the Windows console |
 | o//tool/viz/fliphex.com | Returns the negative of a number as a signed 32-bit integer in hex |
