@@ -46,24 +46,24 @@ Welcome to the cosmopolitan wiki!
 ### Build Tools
 | Path | Description |
 |------|-------------|
-| o//tool/build/apelink.com | |
-| o//tool/build/ar.com | |
-| o//tool/build/assimilate.com | |
-| o//tool/build/compile.com | |
-| o//tool/build/mkdeps.com | |
-| o//tool/build/pecheck.com | |
-| o//third_party/ctags/ctags.com | |
-| o//tool/build/zipobj.com | |
-| o//tool/build/zipcopy.com | |
-| o//tool/build/runit.com | |
-| o//tool/build/runitd.com | |
-| o//tool/build/fixupobj.com | |
-| o//tool/build/package.com | |
-| o//tool/build/march-native.com | |
-| o//tool/build/elf2pe.com | |
-| o//tool/build/freebsd2sysv.com | |
-| o//tool/build/objbincopy.com | |
-| o//tool/build/rollup.com | |
+| o//tool/build/apelink.com | Create multi-architecture Actually Portable Executables from many ELF files |
+| o//tool/build/ar.com | Fast UNIX archive creator |
+| o//tool/build/assimilate.com | Converts Actually Portable Executables to the host's preferred executable format |
+| o//tool/build/compile.com | Compiler wrapper for the Cosmopolitan build process |
+| o//tool/build/mkdeps.com | Generate Makefiles with header dependencies for the Cosmopolitan build process |
+| o//tool/build/pecheck.com | Linter for PE format executables |
+| o//third_party/ctags/ctags.com | Programming language object index generator |
+| o//tool/build/zipobj.com | Arbitrary file to ELF object file converter |
+| o//tool/build/zipcopy.com | Zip artifact copier for Actually Portable Executables |
+| o//tool/build/runit.com | Remote test runner |
+| o//tool/build/runitd.com | Remote test runner daemon |
+| o//tool/build/fixupobj.com | Fixes objects for use in Actually Portable Executables |
+| o//tool/build/package.com | Symbol reference verifier |
+| o//tool/build/march-native.com | Prints compiler flags for enabling CPU-specific optimizations based on host CPU |
+| o//tool/build/elf2pe.com | ELF executable to PE converter |
+| o//tool/build/freebsd2sysv.com | Changes ELF header from FreeBSD to SysV. |
+| o//tool/build/objbincopy.com | Faster `objcopy -SO binary` alternative for linking with custom executable headers. |
+| o//tool/build/rollup.com | Amalgamates Cosmopolitan header files. |
 
 ### Terminal
 | Path | Description |
