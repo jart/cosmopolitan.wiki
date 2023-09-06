@@ -172,22 +172,22 @@ with shell scripting utilities across different operating systems.
 ### Informational Tools
 | Path | Description |
 |------|-------------|
-| o//examples/printargs.com | |
-| o//examples/stackexplorer.com | |
-| o//tool/viz/cpuid.com | (x86 only) |
-| o//tool/viz/printpeb.com | (windows only) |
-| o//tool/viz/virtualquery.com | (windows only) |
-| o//examples/rlimit.com | |
-| [o//examples/rusage.com](https://github.com/jart/cosmopolitan/wiki/rusage.com) | inspect runtime and memory use of a command |
-| o//examples/getcpucount.com | |
-| o//examples/loadavg.com | |
-| o//examples/date.com | |
-| o//tool/viz/maxmind.com | |
-| o//examples/stat.com | |
-| o//examples/statfs.com | |
-| o//examples/sysconf.com | |
-| o//examples/sysinfo.com | |
-| o//examples/uname.com | |
+| o//examples/printargs.com | Prints an overview of the environment. |
+| o//examples/stackexplorer.com | Prints the contents of the initial process stack. |
+| o//tool/viz/cpuid.com | Decodes CPUID data and prints CPU capabilities. x86 only. |
+| o//tool/viz/printpeb.com | Prints information from the Windows Process Environment Block. Windows only. |
+| o//tool/viz/virtualquery.com | Prints the Win32 virtual memory layout. Windows only. |
+| o//examples/rlimit.com | Prints and changes UNIX system limits. |
+| [o//examples/rusage.com](https://github.com/jart/cosmopolitan/wiki/rusage.com) | Inspects runtime and memory use of a command. |
+| o//examples/getcpucount.com | Prints number of CPU cores available on the system. |
+| o//examples/loadavg.com | Prints system load average. |
+| o//examples/date.com | Prints current ISO 8601 timestamp. |
+| o//tool/viz/maxmind.com | Checks IP addresses in MaxMind database (MMDB) files. |
+| o//examples/stat.com | File metadata viewer. |
+| o//examples/statfs.com | Filesystem metadata viewer. |
+| o//examples/sysconf.com | Shows cosmopolitan sysconf values. |
+| o//examples/sysinfo.com | Shows system uptime, process count and memory information. |
+| o//examples/uname.com | Shows information about the operating system. |
 
 ### System Tools
 | Path | Description |
