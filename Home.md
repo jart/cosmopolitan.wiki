@@ -52,7 +52,7 @@ Welcome to the cosmopolitan wiki!
 | o//tool/build/compile.com | Compiler wrapper for the Cosmopolitan build process |
 | o//tool/build/mkdeps.com | Generate Makefiles with header dependencies for the Cosmopolitan build process |
 | o//tool/build/pecheck.com | Linter for PE format executables |
-| o//third_party/ctags/ctags.com | Programming language object index generator |
+| o//third_party/ctags/ctags.com | Programming language object index generator. Enables LSP-style features in your editor. [vim](https://stackoverflow.com/questions/5542675/how-to-get-ctags-working-inside-vim), [emacs](https://www.emacswiki.org/emacs/BuildTags) |
 | o//tool/build/zipobj.com | Arbitrary file to ELF object file converter |
 | o//tool/build/zipcopy.com | Zip artifact copier for Actually Portable Executables |
 | o//tool/build/runit.com | Remote test runner |
@@ -113,7 +113,7 @@ Welcome to the cosmopolitan wiki!
 | o//third_party/ggml/llama.com | [llama.cpp](https://github.com/ggerganov/llama.cpp): allows interacting with LLaMA-based large language models |
 | o//third_party/ggml/quantize.com | Quantize LLM models |
 | o//third_party/ggml/perplexity.com | Measure perplexity of LLM models |
-| o//third_party/radpajama/radpajama.com | [redpajama.cpp](https://github.com/togethercomputer/redpajama.cpp): llama.cpp with RedPajama LLM support |
+| o//third_party/radpajama/radpajama.com | fork of [redpajama.cpp](https://github.com/togethercomputer/redpajama.cpp): llama.cpp with RedPajama LLM support |
 | o//third_party/radpajama/radpajama-chat.com | Chat interface for redpajama.cpp |
 | o//third_party/radpajama/radpajama-copy.com | Copy RedPajama LLM models |
 | o//third_party/radpajama/radpajama-quantize.com | Quantize RedPajama LLM models |
@@ -184,82 +184,4 @@ with shell scripting utilities across different operating systems.
 | o//tool/viz/maxmind.com | Checks IP addresses in MaxMind database (MMDB) files. |
 | o//examples/stat.com | File metadata viewer. |
 | o//examples/statfs.com | Filesystem metadata viewer. |
-| o//examples/sysconf.com | Shows cosmopolitan sysconf values. |
-| o//examples/sysinfo.com | Shows system uptime, process count and memory information. |
-| o//examples/uname.com | Shows information about the operating system. |
-
-### System Tools
-| Path | Description |
-|------|-------------|
-| o//examples/reboot.com | Performs system reboot. |
-| o//examples/shutdown.com | Shuts down the system. |
-| o//tool/build/dropcache.com | Clears file system cache. Linux only. |
-
-### Compression Tools
-| Path | Description |
-|------|-------------|
-| o//third_party/zstd/zstd.com | Zstandard compression tool. |
-| o//tool/build/gzip.com | Gzip compression tool. |
-| o//third_party/zip/zip.com | ZIP archiving tool. |
-| o//third_party/unzip/unzip.com | ZIP archive extractor. |
-| o//third_party/zip/zipnote.com | Attaches comments to a ZIP archive. |
-| o//third_party/zip/zipcloak.com | Encrypts a ZIP archive. |
-| o//third_party/zip/zipsplit.com | Splits ZIP archives. |
-| o//third_party/bzip2/bzip2.com | Bzip2 compression tool. |
-| o//third_party/bzip2/bzip2recover.com | Bzip2 data recovery tool. |
-| o//third_party/lz4cli/lz4cli.com | LZ4 compression tool. |
-| o//third_party/smallz4/smallz4.com | Optimal LZ4 compression tool. |
-| o//third_party/smallz4/smallz4cat.com | Decompresses and reads LZ4 files.|
-| o//third_party/xxhash/xxhsum.com | Extremely fast non-cryptographic hash tool. |
-| o//examples/compress.com | Compresses data in zlib format. |
-| o//examples/decompress.com | Decompresses zlib format data. |
-
-### Unclassified
-| Path | Description |
-|------|-------------|
-| o//examples/time.com | Measures command execution time. Equivalent of UNIX `time` command. |
-| o//examples/tls.com | Demonstration of thread local storage. Does not write any output. |
-| o//examples/ucontext-sigfpe-recovery.com | Demonstration of changing CPU state on signal delivery. |
-| o//examples/vga.com | Demonstration of baremetal VGA console text rendering. |
-| o//examples/vga2.com | Demonstration of baremetal program crash reporting. |
-| o//examples/vqsort.com | Demonstration of very fast array sorting using vectorized quicksort. |
-| o//examples/walk.com | Demonstration of directory walking. |
-| o//third_party/python/Parser/asdl_c.com | Generates C code from an [ASDL](http://asdl.sourceforge.net/) description. |
-| o//third_party/python/freeze.com | Packages Python code into C. |
-| o//third_party/python/hello.com | Prints `hello world`. |
-| o//third_party/python/pycomp.com | Compiles Python code. |
-| o//third_party/python/pystone.com | Pystone benchmark program. |
-| o//third_party/python/repl.com | `python.com` with most of the builtin modules removed. |
-| o//third_party/quickjs/unicode_gen.com | Generates Unicode tables. |
-| o//tool/build/bigmul.com | Cryptographic multiplication kernel generator. |
-| o//tool/build/deltaify.com | Prints time difference between incoming input data chunks. |
-| o//tool/build/fastdiff.com | Scalable version of the `diff` tool. |
-| o//tool/build/helpop.com | Decodes geek operand notation from [ref.x86asm.net](http://ref.x86asm.net/). |
-| o//tool/build/lz4toasm.com | LZ4 content embedder. |
-| o//tool/build/symtab.com | ELF to symbol table file dump tool. |
-| o//tool/build/unbuffer.com | Buffers a command's output and only returns it once the command finishes. |
-| o//tool/build/unbundle.com | Decompresses files in `third_party/gcc` and prepares them for use in the build. |
-| o//tool/decode/hex.com | Converts binary data to hex. |
-| o//tool/decode/mkcombos.com | Builds a sparse unicode combining codepoint dataset. |
-| o//tool/decode/mkwides.com | Converts Unicode "monospace widths" to bitsets. |
-| o//tool/decode/unhex.com | Hex to binary converter. |
-| o//tool/decode/word.com | Displays bytes as a binary word. |
-| o//tool/lambda/asc2bin.com | Converts ASCII binary to binary data. |
-| o//tool/lambda/blcdump.com | Dumps Binary Lambda Calculus as various notations. |
-| o//tool/lambda/bru2bin.com | Converts de Bruijn notation to ASCII binary |
-| o//tool/lambda/lam2bin.com | Converts lambda notation to ASCII binary |
-| o//tool/net/wb.com | HTTP(S) benchmark tool |
-| o//tool/viz/ascii2utf8.com | Convert ASCII combining markings to Unicode |
-| o//tool/viz/basicidea.com | |
-| o//tool/viz/bin2asm.com | Dumps standard input as a GNU assembler .byte directive |
-| o//tool/viz/comma.com | |
-| o//tool/viz/double2int.com | |
-| o//tool/viz/dumphexc.com | Dumps standard input as a string with hex literals |
-| o//tool/viz/fixconsole.com | Resets the Windows console |
-| o//tool/viz/fliphex.com | Returns the negative of a number as a signed 32-bit integer in hex |
-| o//tool/viz/fontspace.com | Visualizes how much of the Unicode character space is defined by a font |
-| o//tool/viz/generatetortureimage.com | Generates a 1920x1080 yellow/blue checkerboard pattern image |
-| o//tool/viz/getglyph.com | Print a list of all available Unicode codepoints in a TrueType font |
-| o//tool/viz/od16.com | Print binary as signed 16-bit decimal numbers |
-| o//tool/viz/printdos2errno.com | |
-| o//tool/viz/tailf.com | Reads a file as it grows, but with a lower poll rate than `tail -f`. |
+| o//examples/sysconf.com | Shows cosmopolita
