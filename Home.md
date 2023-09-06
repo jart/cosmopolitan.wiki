@@ -253,8 +253,6 @@ with shell scripting utilities across different operating systems.
 | o//tool/build/unbuffer.com | Buffers a command's output and only returns it once the command finishes. |
 | o//tool/build/unbundle.com | Decompresses files in `third_party/gcc` and prepares them for use in the build. |
 | o//tool/decode/hex.com | Converts binary data to hex. |
-| o//tool/decode/mkcombos.com | Builds a sparse unicode combining codepoint dataset. |
-| o//tool/decode/mkwides.com | Converts Unicode "monospace widths" to bitsets. |
 | o//tool/decode/unhex.com | Hex to binary converter. |
 | o//tool/decode/word.com | Displays bytes as a binary word. |
 | o//tool/net/wb.com | HTTP(S) benchmark tool |
