@@ -256,7 +256,7 @@ with shell scripting utilities across different operating systems.
 | o//tool/decode/unhex.com | Hex to binary converter. |
 | o//tool/decode/word.com | Displays bytes as a binary word. |
 | o//tool/net/wb.com | HTTP(S) benchmark tool |
-| o//tool/viz/ascii2utf8.com | Convert ASCII combining markings to Unicode |
+| o//tool/viz/ascii2utf8.com | Convert ASCII combining markings to Unicode. Meant to be used to transform manpages to Unicode. |
 | o//tool/viz/basicidea.com | Print an image to the terminal using the simplest implementation possible |
 | o//tool/viz/bin2asm.com | Dumps standard input as a GNU assembler .byte directive |
 | o//tool/viz/dumphexc.com | Dumps standard input as a string with hex literals |
