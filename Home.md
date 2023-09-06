@@ -199,21 +199,21 @@ with shell scripting utilities across different operating systems.
 ### Compression Tools
 | Path | Description |
 |------|-------------|
-| o//third_party/zstd/zstd.com | |
-| o//tool/build/gzip.com | |
-| o//third_party/zip/zip.com | |
-| o//third_party/unzip/unzip.com | |
-| o//third_party/zip/zipnote.com | |
-| o//third_party/zip/zipcloak.com | |
-| o//third_party/zip/zipsplit.com | |
-| o//third_party/bzip2/bzip2.com | |
-| o//third_party/bzip2/bzip2recover.com | |
-| o//third_party/lz4cli/lz4cli.com | |
-| o//third_party/smallz4/smallz4.com | |
-| o//third_party/smallz4/smallz4cat.com | |
-| o//third_party/xxhash/xxhsum.com | |
-| o//examples/compress.com | |
-| o//examples/decompress.com | |
+| o//third_party/zstd/zstd.com | Zstandard compression tool. |
+| o//tool/build/gzip.com | Gzip compression tool. |
+| o//third_party/zip/zip.com | ZIP archiving tool. |
+| o//third_party/unzip/unzip.com | ZIP archive extractor. |
+| o//third_party/zip/zipnote.com | Attaches comments to a ZIP archive. |
+| o//third_party/zip/zipcloak.com | Encrypts a ZIP archive. |
+| o//third_party/zip/zipsplit.com | Splits ZIP archives. |
+| o//third_party/bzip2/bzip2.com | Bzip2 compression tool. |
+| o//third_party/bzip2/bzip2recover.com | Bzip2 data recovery tool. |
+| o//third_party/lz4cli/lz4cli.com | LZ4 compression tool. |
+| o//third_party/smallz4/smallz4.com | Optimal LZ4 compression tool. |
+| o//third_party/smallz4/smallz4cat.com | Decompresses and reads LZ4 files.|
+| o//third_party/xxhash/xxhsum.com | Extremely fast non-cryptographic hash tool. |
+| o//examples/compress.com | Compresses data in zlib format. |
+| o//examples/decompress.com | Decompresses zlib format data. |
 
 ### Unclassified
 | Path | Description |
