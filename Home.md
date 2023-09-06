@@ -216,38 +216,38 @@ with shell scripting utilities across different operating systems.
 | o//examples/decompress.com | Decompresses zlib format data. |
 
 ### Unclassified
+<!-- TODO: Review unbuffer.com, mkcombos.com, mkwides.com, blcdump.com description, see if x86combos.com should be put back (came after unbundle.com) -->
 | Path | Description |
 |------|-------------|
-| o//examples/time.com | |
-| o//examples/tls.com | |
-| o//examples/ucontext-sigfpe-recovery.com | |
-| o//examples/vga.com | |
-| o//examples/vga2.com | |
-| o//examples/vqsort.com | |
-| o//examples/walk.com | |
-| o//third_party/python/Parser/asdl_c.com | |
-| o//third_party/python/freeze.com | |
-| o//third_party/python/hello.com | |
-| o//third_party/python/pycomp.com | |
-| o//third_party/python/pystone.com | |
-| o//third_party/python/repl.com | |
-| o//third_party/quickjs/unicode_gen.com | |
-| o//tool/build/bigmul.com | |
-| o//tool/build/deltaify.com | |
-| o//tool/build/fastdiff.com | |
-| o//tool/build/helpop.com | |
-| o//tool/build/lz4toasm.com | |
-| o//tool/build/symtab.com | |
-| o//tool/build/unbuffer.com | |
-| o//tool/build/unbundle.com | |
-| o//tool/build/x86combos.com | |
-| o//tool/decode/hex.com | |
-| o//tool/decode/mkcombos.com | |
-| o//tool/decode/mkwides.com | |
-| o//tool/decode/unhex.com | |
-| o//tool/decode/word.com | |
-| o//tool/lambda/asc2bin.com | |
-| o//tool/lambda/blcdump.com | |
+| o//examples/time.com | Measures command execution time. Equivalent of UNIX `time` command. |
+| o//examples/tls.com | Demonstration of thread local storage. Does not write any output. |
+| o//examples/ucontext-sigfpe-recovery.com | Demonstration of changing CPU state on signal delivery. |
+| o//examples/vga.com | Demonstration of baremetal VGA console text rendering. |
+| o//examples/vga2.com | Demonstration of baremetal program crash reporting. |
+| o//examples/vqsort.com | Demonstration of very fast array sorting using vectorized quicksort. |
+| o//examples/walk.com | Demonstration of directory walking. |
+| o//third_party/python/Parser/asdl_c.com | Generates C code from an [ASDL](http://asdl.sourceforge.net/) description. |
+| o//third_party/python/freeze.com | Packages Python code into C. |
+| o//third_party/python/hello.com | Prints `hello world`. |
+| o//third_party/python/pycomp.com | Compiles Python code. |
+| o//third_party/python/pystone.com | Pystone benchmark program. |
+| o//third_party/python/repl.com | `python.com` with most of the builtin modules removed. |
+| o//third_party/quickjs/unicode_gen.com | Generates Unicode tables. |
+| o//tool/build/bigmul.com | Cryptographic multiplication kernel generator. |
+| o//tool/build/deltaify.com | Prints time difference between incoming input data chunks. |
+| o//tool/build/fastdiff.com | Scalable version of the `diff` tool. |
+| o//tool/build/helpop.com | Decodes geek operand notation from [ref.x86asm.net](http://ref.x86asm.net/). |
+| o//tool/build/lz4toasm.com | LZ4 content embedder. |
+| o//tool/build/symtab.com | ELF to symbol table file dump tool. |
+| o//tool/build/unbuffer.com | Buffers a command's output and only returns it once the command finishes. |
+| o//tool/build/unbundle.com | Decompresses files in `third_party/gcc` and prepares them for use in the build. |
+| o//tool/decode/hex.com | Converts binary data to hex. |
+| o//tool/decode/mkcombos.com | Builds a sparse unicode combining codepoint dataset. |
+| o//tool/decode/mkwides.com | Converts Unicode "monospace widths" to bitsets. |
+| o//tool/decode/unhex.com | Hex to binary converter. |
+| o//tool/decode/word.com | Displays bytes as a binary word. |
+| o//tool/lambda/asc2bin.com | Converts ASCII binary to binary data. |
+| o//tool/lambda/blcdump.com | Dumps Binary Lambda Calculus as various notations. |
 | o//tool/lambda/bru2bin.com | |
 | o//tool/lambda/lam2bin.com | |
 | o//tool/lambda/lambda.com | |
@@ -267,4 +267,4 @@ with shell scripting utilities across different operating systems.
 | o//tool/viz/getglyph.com | |
 | o//tool/viz/od16.com | |
 | o//tool/viz/printdos2errno.com | |
-| o//tool/viz/tailf.com | |
+| o//tool/viz/tailf.com | Reads a file as it grows, but with a lower poll rate than `tail -f`. |
