@@ -13,6 +13,28 @@ build/bootstrap/make.com o//third_party/quickjs/qjs.com
 ## Usage Examples
 Run and test the interpreter:
 ```
+$ o/third_party/quickjs/qjs.com
+QuickJS - Type "\h" for help
+qjs >: console.log(2+2)
+4
+undefined
+qjs >:
+```
+
+Print 10 numbers from the Fibonacci sequence:
+```
+qjs >: let a = 0, b = 1, temp; for (let i = 0; i<9; i++) { console.log(a); temp = a+b; a=b; b=temp; }
+0
+1
+1
+2
+3
+5
+8
+13
+21
+34
+```
 
 ## Documentation
 - [Official documentation](https://bellard.org/quickjs/quickjs.html)
