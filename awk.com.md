@@ -35,3 +35,4 @@ chmod +x awk.com
 
 ## Documentation
 - https://github.com/jart/cosmopolitan/blob/master/third_party/awk/README
+- https://justine.lol/awk/
