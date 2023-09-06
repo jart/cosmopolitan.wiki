@@ -192,9 +192,9 @@ with shell scripting utilities across different operating systems.
 ### System Tools
 | Path | Description |
 |------|-------------|
-| o//examples/reboot.com | |
-| o//examples/shutdown.com | |
-| o//tool/build/dropcache.com | |
+| o//examples/reboot.com | Performs system reboot. |
+| o//examples/shutdown.com | Shuts down the system. |
+| o//tool/build/dropcache.com | Clears file system cache. Linux only. |
 
 ### Compression Tools
 | Path | Description |
