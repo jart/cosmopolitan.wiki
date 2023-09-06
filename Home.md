@@ -6,7 +6,7 @@ Welcome to the cosmopolitan wiki!
 <!-- Note that in Markdown, there's no need to properly do spacing on these tables. -->
 | Path | Description |
 |------|-------------|
-| o//examples/nesemu1.com | Joel Yliluoma's [Command-line NES emulator](https://justine.lol/nesemu1.html) |
+| o//examples/nesemu1.com | A fork of Joel Yliluoma's NES emulator that runs in the [command-line](https://justine.lol/nesemu1.html) |
 | o//examples/hangman.com | Hangman game without visuals |
 | o//tool/viz/life.com | [apelife](https://justine.lol/apelife/): Conway's Game of Life, with Windows GUI support |
 | o//tool/viz/deathstar.com | Death Star with dynamic, animated lighting |
