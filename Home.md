@@ -153,7 +153,6 @@ with shell scripting utilities across different operating systems.
 | o//tool/decode/base64.com | Encodes or decodes Base64 data from standard input. |
 
 ### Binary Analysis
-<!-- Note: Replace description for bf.com -->
 | Path | Description |
 |------|-------------|
 | o//tool/viz/memzoom.com | Interactive live process memory viewer |
@@ -168,6 +167,7 @@ with shell scripting utilities across different operating systems.
 | o//tool/viz/fold.com | Folds text to a specific number of characters per line |
 | o//tool/decode/x86opinfo.com | Decodes a single x86 instruction. |
 | o//tool/viz/unbing.com | Reverses bing.com conversion |
+| o//tool/viz/bd.com | [braille dump](https://justine.lol/braille/): Dumps files or standard input as a hexdump with Braille characters for `0x81` through `0xff`|
 
 ### Informational Tools
 | Path | Description |
@@ -216,7 +216,6 @@ with shell scripting utilities across different operating systems.
 | o//examples/decompress.com | Decompresses zlib format data. |
 
 ### Unclassified
-<!-- TODO: Review unbuffer.com, mkcombos.com, mkwides.com, blcdump.com description, see if x86combos.com should be put back (came after unbundle.com) -->
 | Path | Description |
 |------|-------------|
 | o//examples/time.com | Measures command execution time. Equivalent of UNIX `time` command. |
@@ -248,23 +247,21 @@ with shell scripting utilities across different operating systems.
 | o//tool/decode/word.com | Displays bytes as a binary word. |
 | o//tool/lambda/asc2bin.com | Converts ASCII binary to binary data. |
 | o//tool/lambda/blcdump.com | Dumps Binary Lambda Calculus as various notations. |
-| o//tool/lambda/bru2bin.com | |
-| o//tool/lambda/lam2bin.com | |
-| o//tool/lambda/lambda.com | |
-| o//tool/net/wb.com | |
-| o//tool/viz/ascii2utf8.com | |
+| o//tool/lambda/bru2bin.com | Converts de Bruijn notation to ASCII binary |
+| o//tool/lambda/lam2bin.com | Converts lambda notation to ASCII binary |
+| o//tool/net/wb.com | HTTP(S) benchmark tool |
+| o//tool/viz/ascii2utf8.com | Convert ASCII combining markings to Unicode |
 | o//tool/viz/basicidea.com | |
-| o//tool/viz/bd.com | |
-| o//tool/viz/bin2asm.com | |
+| o//tool/viz/bin2asm.com | Dumps standard input as a GNU assembler .byte directive |
 | o//tool/viz/comma.com | |
 | o//tool/viz/double2int.com | |
-| o//tool/viz/dumphexc.com | |
+| o//tool/viz/dumphexc.com | Dumps standard input as a string with hex literals |
 | o//tool/viz/echoctl.com | |
-| o//tool/viz/fixconsole.com | |
-| o//tool/viz/fliphex.com | |
+| o//tool/viz/fixconsole.com | Resets the Windows console |
+| o//tool/viz/fliphex.com | Returns the negative of a number as a signed 32-bit integer in hex |
 | o//tool/viz/fontspace.com | |
-| o//tool/viz/generatetortureimage.com | |
-| o//tool/viz/getglyph.com | |
-| o//tool/viz/od16.com | |
+| o//tool/viz/generatetortureimage.com | Generates a 1920x1080 yellow/blue checkerboard pattern image |
+| o//tool/viz/getglyph.com | Print a list of all available Unicode codepoints in a TrueType font |
+| o//tool/viz/od16.com | Print binary as signed 16-bit decimal numbers |
 | o//tool/viz/printdos2errno.com | |
 | o//tool/viz/tailf.com | Reads a file as it grows, but with a lower poll rate than `tail -f`. |
