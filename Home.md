@@ -156,7 +156,7 @@ Welcome to the cosmopolitan wiki!
 - o//tool/viz/printpeb.com (windows only)
 - o//tool/viz/virtualquery.com (windows only)
 - o//examples/rlimit.com
-- o//examples/rusage.com
+- [o//examples/rusage.com](https://github.com/jart/cosmopolitan/wiki/rusage.com): inspect runtime and memory use of a command
 - o//examples/getcpucount.com
 - o//examples/loadavg.com
 - o//examples/date.com
