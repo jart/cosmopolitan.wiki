@@ -66,7 +66,7 @@ Welcome to the cosmopolitan wiki!
 
 ### Editors
 
-- o//examples/kilo.com: tiny, nano-esque edito
+- o//examples/kilo.com: tiny, nano-esque editor
 
 ### Shells
 
