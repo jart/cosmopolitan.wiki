@@ -16,7 +16,7 @@ Welcome to the cosmopolitan wiki!
 - o//third_party/make/make.com: [Landlock Make](https://justine.lol/make/), GNU Make with Makefile-determined process sandboxing
 - o//third_party/lua/lua.com: Lua 5.4.3, can be turned into your own CLI app with Redbean-style ZIP magic
 - o//third_party/sqlite3/sqlite3.com: SQLite3 database client/manager
-- o//third_party/awk/awk.com: Portable AWK text processor
+- [o//third_party/awk/awk.com](https://github.com/jart/cosmopolitan/wiki/awk.com): Portable AWK text processor
 - o//third_party/sed/sed.com: Portable sed text processor
 - o//third_party/tidy/tidy.com: tidy and pretty-print XML/HTML/XHTML
 - o//tool/lambda/lambda.com: [Binary Lambda Calculus processor](https://justine.lol/lambda/), user-friendly
