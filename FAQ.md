@@ -18,11 +18,11 @@ An example: the program runs fine when run straight from the command line, but u
 
 ### "My program isn't behaving the way I expect"
 
-There are a few differences between cosmopolitan binaries and normal C binaries. Some of these are platform-dependent. They mostly stem from the fact that cosmopolitan binaries run as interpreter scripts on unices. Some are documented here.
+There are a few differences between cosmopolitan binaries and normal C binaries. Some of these are platform-dependent. They mostly stem from the fact that cosmopolitan binaries run as interpreter scripts on unices, and therefore are mostly resolvable via `--assimilate`. Some are documented here.
 
 #### "My `argv[0]` is getting clobbered!"
 
-This is the normal behavior of `execve` on Linux with interpreter scripts. (Even with `binfmt_misc`, cosmopolitan programs are still interpreter scripts; they are just immediately “interpreted” by `/usr/bin/ape`.) To quote from the `execve(2)` manpage:
+This is the normal behavior of `execve` on Linux with interpreter scripts. Even with the loader registered in `binfmt_misc`, cosmopolitan programs are still interpreter scripts; they are just immediately “interpreted” by `/usr/bin/ape`. To quote from the `execve(2)` manpage:
 
 > ```
 > If  the  pathname argument of execve() specifies an interpreter script,
