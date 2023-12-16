@@ -44,7 +44,7 @@ First of all, are you feeling okay? Second of all, it is usually the case (confi
 1. There is a TOCTOU problem between the kernel opening and reading the file to find the interpreter, and the invoked interpreter opening the file to execute it.
 2. Generally it is very difficult to secure a setuid interpreter under all possible modifications to things like the `PATH` and `IFS` variables, etc.
 
-Cosmopolitan is not (or ought not be) particularly subject to 2; it is, however, subject to 1. (We also have a TOCTOU between the loader finding the program and the program opening itself to read its zip archive.)
+Cosmopolitan is not (or ought not be) particularly subject to 2; it is, however, subject to 1. (We also have a TOCTOU between the loader finding the program and the program opening itself to read its zip archive. As such, you should usually assume that the contents of `/zip` are user-modifiable. For shell rc or tzinfo files, this is usually fine; for `sudoers` it is not.)
 
 If you wanted to have a setuid cosmopolitan binary (e.g. to run `doas` on any system), you would need to either patch your kernel (presumably using a file named something like `yolo.patch`), or create a helper program to run your program in a secure way. The [Perl security](https://perldoc.perl.org/perlsec) documentation may be of use here.
 
