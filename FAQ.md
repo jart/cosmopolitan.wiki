@@ -36,7 +36,7 @@ This is the normal behavior of `execve` on Linux with interpreter scripts. Even 
 > way to get the argv[0] that was passed to the execve() call.
 > ```
 
-It used to be the case that the ape loader would clobber `argv[0]` on all platforms in most cases; if you are not using Linux and are using an old loader, that may be what is going on. For instance, OS X preserves `argv[0]` across `execve` by default.
+It used to be the case that the ape loader would clobber `argv[0]` on all platforms in most cases; if you are not using Linux and are using an old loader, that may be what is going on. For instance, OS X seems to preserve `argv[0]` across `execve` by default.
 
 #### "My `setuid` cosmopolitan binary isn’t working!"
 
