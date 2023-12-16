@@ -20,9 +20,9 @@ An example: the program runs fine when run straight from the command line, but u
 
 There are a few differences between cosmopolitan binaries and normal C binaries. Some of these are platform-dependent. They mostly stem from the fact that cosmopolitan binaries run as interpreter scripts on unices, and therefore are mostly resolvable via `--assimilate`. Some are documented here.
 
-#### "My `argv[0]` is getting clobbered!"
+#### "My `argv[0]` is getting clobbered"
 
-This is the normal behavior of `execve` on Linux with interpreter scripts. Even with the loader registered in `binfmt_misc`, cosmopolitan programs are still interpreter scripts; they are just immediately “interpreted” by `/usr/bin/ape`. To quote from the `execve(2)` manpage:
+This is usually how `execve` with interpreter scripts works. Even with the loader registered in `binfmt_misc`, cosmopolitan programs are still interpreter scripts; they are just immediately “interpreted” by `/usr/bin/ape`. To quote from the `execve(2)` manpage:
 
 > ```
 > If  the  pathname argument of execve() specifies an interpreter script,
@@ -36,9 +36,9 @@ This is the normal behavior of `execve` on Linux with interpreter scripts. Even 
 > way to get the argv[0] that was passed to the execve() call.
 > ```
 
-It used to be the case that the ape loader would clobber `argv[0]` on all platforms in most cases; if you are not using Linux and are using an old loader, that may be what is going on. For instance, OS X seems to preserve `argv[0]` across `execve` by default.
+It used to be the case that the ape loader would also clobber `argv[0]` in most cases; as of [f94c11d9](https://github.com/jart/cosmopolitan/commit/f94c11d978efae1761dc27be9ffe75f365323a6c) it doesn't do that anymore, so if you are seeing this happen and your loader is more recent than that change, then it is most likely your OS that is doing it.
 
-#### "My `setuid` cosmopolitan binary isn’t working!"
+#### "My `setuid` cosmopolitan binary isn’t working"
 
 First of all, are you feeling okay? Second of all, it is usually the case (confirmed on Linux and OS X) that the `setuid`/`setgid` bits are ignored on interpreter scripts. The two reasons given are:
 1. There is a TOCTOU problem between the kernel opening and reading the file to find the interpreter, and the invoked interpreter opening the file to execute it.
