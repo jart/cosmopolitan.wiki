@@ -22,7 +22,7 @@ There are a few differences between cosmopolitan binaries and normal C binaries.
 
 #### "My `argv[0]` is getting clobbered"
 
-This is usually how `execve` with interpreter scripts works. Even with the loader registered in `binfmt_misc`, cosmopolitan programs are still interpreter scripts; they are just immediately “interpreted” by `/usr/bin/ape`. To quote from the `execve(2)` manpage:
+This is usually how `execve` with interpreter scripts works. To quote from the `execve(2)` manpage:
 
 > ```
 > If  the  pathname argument of execve() specifies an interpreter script,
@@ -36,7 +36,7 @@ This is usually how `execve` with interpreter scripts works. Even with the loade
 > way to get the argv[0] that was passed to the execve() call.
 > ```
 
-It used to be the case that the ape loader would also clobber `argv[0]` in most cases; as of [f94c11d9](https://github.com/jart/cosmopolitan/commit/f94c11d978efae1761dc27be9ffe75f365323a6c) it doesn't do that anymore, so if you are seeing this happen and your loader is more recent than that change, then it is most likely your OS that is doing it.
+In spite of this, cosmopolitan libc does some work to preserve `argv[0]` where it can. If you have installed the `binfmt_misc` registrations with `apeinstall.sh` as of [15548b52](https://github.com/jart/cosmopolitan/commit/15548b523c840ea5b6b155625ffa12444e430db1), and your kernel is 5.12 or newer, then `argv[0]` should usually be preserved. It will also be preserved if the loader is called with `ape -`. If `argv[0]` is being clobbered anyway, and you are using a recent version of cosmopolitan, then it is your OS doing the clobbering.
 
 #### "My `setuid` cosmopolitan binary isn’t working"
 
@@ -44,9 +44,9 @@ First of all, are you feeling okay? Second of all, it is commonly the case that 
 1. There is a TOCTOU problem between the kernel opening and reading the file to find the interpreter, and the invoked interpreter opening the file to execute it.
 2. Generally it is very difficult to secure a setuid interpreter under all possible modifications to things like the `PATH` and `IFS` variables, etc.
 
-Cosmopolitan is not (or ought not be) particularly subject to 2; it is, however, subject to 1. (We also have a TOCTOU between the loader finding the program and the program opening itself to read its zip archive. As such, you should usually assume that the contents of `/zip` are user-modifiable. For shell rc or tzinfo files, this is usually acceptable; for `sudoers` it is not.)
+Cosmopolitan is not (or ought not be) particularly subject to 2; it is, however, subject to 1. (We also have a TOCTOU between the loader finding the program and the program opening itself to read its zip archive.)
 
-On a few operating systems, secure setuid shebangs are supported via `/dev/fd`; details [here](https://unix.stackexchange.com/a/2910). On Linux, the only way is to either patch your kernel (presumably using a file named something like `yolo.patch`) or create a helper program that runs your program in a secure way. The [Perl security](https://perldoc.perl.org/perlsec) documentation may be of further use here.
+On a few operating systems, secure setuid shebangs are supported via `/dev/fd`; details [here](https://unix.stackexchange.com/a/2910). The [Perl security](https://perldoc.perl.org/perlsec) documentation may be of use if you're trying to make this work.
 
 ### "Zipping files into an executable breaks the executable"
 
