@@ -36,7 +36,9 @@ This is usually how `execve` with interpreter scripts works. To quote from the `
 > way to get the argv[0] that was passed to the execve() call.
 > ```
 
-In spite of this, cosmopolitan libc does some work to preserve `argv[0]` where it can. If you have installed the `binfmt_misc` registrations with `apeinstall.sh` as of [15548b52](https://github.com/jart/cosmopolitan/commit/15548b523c840ea5b6b155625ffa12444e430db1), and your kernel is 5.12 or newer, then `argv[0]` should usually be preserved. It will also be preserved if the loader is called with `ape -`. If `argv[0]` is being clobbered anyway, and you are using a recent version of cosmopolitan, then it is your OS doing the clobbering.
+In spite of this, cosmopolitan libc does some work to preserve `argv[0]` where it can. If you have installed the `binfmt_misc` registrations with `apeinstall.sh` as of [15548b52](https://github.com/jart/cosmopolitan/commit/15548b523c840ea5b6b155625ffa12444e430db1), and your kernel is 5.12 or newer, then `argv[0]` should usually be preserved. It will also be preserved on any platform if the loader is called with `ape -`. If `argv[0]` is being clobbered anyway, and you are using a recent version of cosmopolitan, then it is your OS doing the clobbering.
+
+If you are on Linux with a kernel older than 5.12 and still want to preserve `argv[0]`, your options are to assimilate your binaries or to make a wrapper script, e.g. `/usr/bin/ape-` (or `/usr/bin/ape\ -` if you are feeling particularly BOFH-ish), that calls `exec /usr/bin/ape - "$@"`, and configure your binfmt registrations to use that with the P flag.
 
 #### "My `setuid` cosmopolitan binary isn’t working"
 
