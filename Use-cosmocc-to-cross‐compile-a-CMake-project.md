@@ -23,6 +23,18 @@ add_executable(hello-world main.c)
 
 You can _almost_ just do `CC=cosmocc cmake ...` and call it day. Almost. But not quite! 😉 There are some other CMake settings you need to set to get things to work well with `cosmocc`.
 
+First, you'll need to add a `CMAKE_USER_MAKE_RULES_OVERRIDE` file to define the object suffix as `.o` instead of `.obj`. `cosmocc` currently doesn't work if the object extension is not `.o`. 🤷‍♀️
+
+<div><code>cosmocc-override.cmake</code></div>
+
+```cmake
+set(CMAKE_ASM_OUTPUT_EXTENSION .o)
+set(CMAKE_C_OUTPUT_EXTENSION .o)
+set(CMAKE_CXX_OUTPUT_EXTENSION .o)
+```
+
+**Why can't we just specify `-DCMAKE_C_OUTPUT_EXTENSION=".o"` on the command line?** It gets overridden by the `Generic` configuration which is loaded later and _overwrites_ any of your `-DCMAKE_C_OUTPUT_EXTENSION=".o"` settings. https://gitlab.kitware.com/cmake/cmake/-/issues/18713 `CMAKE_USER_MAKE_RULES_OVERRIDE` is the recommended way to do it.
+
 <table><td>
 
 ```sh
@@ -30,8 +42,9 @@ ASM="cosmocc" \
 CC="cosmocc" \
 CXX="cosmoc++" \
 cmake \
-  -DCMAKE_SYSTEM_NAME="Linux" \
+  -DCMAKE_SYSTEM_NAME="Generic" \
   -DCMAKE_SYSTEM_PROCESSOR="" \
+  -DCMAKE_USER_MAKE_RULES_OVERRIDE="$PWD/cosmocc-override.cmake" \
   -DCMAKE_AR="$(command -v cosmoar)" \
   -DCMAKE_RANLIB="" \
   -B build
@@ -55,13 +68,13 @@ cmake \
 
 **Do I have to specify `CMAKE_SYSTEM_NAME` and `CMAKE_SYSTEM_PROCESSOR`?** Yes. They configure some CMake variables like what the static library suffix is (`.a`) and other magic✨ stuff.
 
-**Why `CMAKE_SYSTEM_NAME="Linux"` when there's `CMAKE_SYSTEM_NAME="Generic"`?** Using `Generic` would be ideal &mdash; it is <code>unknown-<u><i>unknown</i></u>-cosmo</code> after all &mdash; but `Generic` just _doesn't work_ with `cosmocc` for some reason. 🤷‍♀️
+**Why not `CMAKE_SYSTEM_NAME="Linux"`?** Because we aren't targeting Linux. We aren't even targeting Unix. We are targeting an amorphous unknown common middle-ground between Linux, FreeBSD, macOS, Windows, and others. `Generic` makes the most sense here. It also doesn't cause `if(LINUX)` CMake conditions to run since they might not work when targeting Cosmopolitan.
 
 **Why not `CMAKE_SYSTEM_PROCESSOR="unknown"`?** `if(CMAKE_SYSTEM_PROCESSOR)` is used in CMake internals so we use an empty string.
 
 **Why does `CMAKE_AR` need to be an absolute path?** Unfixed issue. https://gitlab.kitware.com/cmake/cmake/-/issues/18087
 
-**Why does `CMAKE_RANLIB` need to be set if it's just set to an empty string?** To stop CMake using `ranlib`. `cosmocc` doesn't have a `cosmoranlib`.
+**Why does `CMAKE_RANLIB` need to be set if it's just set to an empty string?** To stop CMake using `ranlib`. `cosmocc` doesn't have a `cosmoranlib` (yet).
 
 **Why can't we do `AR="cosmoar"` like `CC` and `CXX`?** Unfixed issue. https://gitlab.kitware.com/cmake/cmake/-/issues/18712
 
