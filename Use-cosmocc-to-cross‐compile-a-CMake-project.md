@@ -85,30 +85,15 @@ cmake --build build
 
 You just made a binary that can be run on Windows 10 x86-64 PCs, M1 MacBooks, Arm 64-bit Linux desktops, and more! 🥳
 
-<sup>On Windows you need to rename it to `.exe` or `.com` to execute it.</sup>
+<sup>On Windows you need to rename it to have an `.exe` or `.com` suffix to execute it.</sup>
 
-<table>
-<thead><th>Linux & macOS<th>Windows
-<tbody><td>
+<table><td>
 
 ```sh
 ./build/hello-world     
 ```
 
-<td>
-
-```pwsh
-mv ./build/hello-world ./build/hello-world.exe     
-./build/hello-world.exe
-```
-
 <tr><td>
-
-```
-Hello world!
-```
-
-<td>
 
 ```
 Hello world!
