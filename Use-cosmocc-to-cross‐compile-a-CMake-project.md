@@ -66,7 +66,7 @@ cmake \
 
 </table>
 
-**Do I have to specify `CMAKE_SYSTEM_NAME` and `CMAKE_SYSTEM_PROCESSOR`?** Yes. They configure some CMake variables like what the static library suffix is (`.a`) and other magic✨ stuff.
+**Do I have to specify `CMAKE_SYSTEM_NAME` and `CMAKE_SYSTEM_PROCESSOR`?** Yes. They configure some CMake magic internally and configure what your `CMakeLists.txt` thinks it's compilation target is.
 
 **Why not `CMAKE_SYSTEM_NAME="Linux"`?** Because we aren't targeting Linux. We aren't even targeting Unix. We are targeting <code>unknown-<u><i>unknown</i></u>-cosmo</code> which in CMake means `Generic`.
 
