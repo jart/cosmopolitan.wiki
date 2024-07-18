@@ -85,7 +85,7 @@ cmake --build build
 
 You just made a binary that can be run on Windows 10 x86-64 PCs, M1 MacBooks, Arm 64-bit Linux desktops, and more! 🥳
 
-<sup>On Windows you need to rename it to have an `.exe` or `.com` suffix to execute it.</sup>
+<sup>On Windows you need to rename it or symlink it to have an `.exe` or `.com` suffix to execute it.</sup>
 
 <table><td>
 
