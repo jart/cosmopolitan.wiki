@@ -33,7 +33,7 @@ set(CMAKE_C_OUTPUT_EXTENSION .o)
 set(CMAKE_CXX_OUTPUT_EXTENSION .o)
 ```
 
-**Why can't we just specify `-DCMAKE_C_OUTPUT_EXTENSION=".o"` on the command line?** It gets overridden by the `Generic` configuration which is loaded later and _overwrites_ any of your `-DCMAKE_C_OUTPUT_EXTENSION=".o"` settings. https://gitlab.kitware.com/cmake/cmake/-/issues/18713 `CMAKE_USER_MAKE_RULES_OVERRIDE` is the recommended way to do it.
+**Why can't we just specify `-DCMAKE_C_OUTPUT_EXTENSION=".o"` on the command line?** It needs to be defined after the `Generic` configuration is loaded so it doesn't get reset to the default `.obj`. `CMAKE_USER_MAKE_RULES_OVERRIDE` is the recommended way to do it. https://gitlab.kitware.com/cmake/cmake/-/issues/18713
 
 <table><td>
 
