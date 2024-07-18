@@ -68,9 +68,9 @@ cmake \
 
 **Do I have to specify `CMAKE_SYSTEM_NAME` and `CMAKE_SYSTEM_PROCESSOR`?** Yes. They configure some CMake variables like what the static library suffix is (`.a`) and other magic✨ stuff.
 
-**Why not `CMAKE_SYSTEM_NAME="Linux"`?** Because we aren't targeting Linux. We aren't even targeting Unix. We are targeting an amorphous unknown common middle-ground between Linux, FreeBSD, macOS, Windows, and others. `Generic` makes the most sense here. It also doesn't cause `if(LINUX)` CMake conditions to run since they might not work when targeting Cosmopolitan.
+**Why not `CMAKE_SYSTEM_NAME="Linux"`?** Because we aren't targeting Linux. We aren't even targeting Unix. We are targeting <code>unknown-<u><i>unknown</i></u>-cosmo</code> which in CMake means `Generic`.
 
-**Why not `CMAKE_SYSTEM_PROCESSOR="unknown"`?** `if(CMAKE_SYSTEM_PROCESSOR)` is used in CMake internals so we use an empty string.
+**Why not `CMAKE_SYSTEM_PROCESSOR="unknown"`?** You're right, we are targetting <code><u><i>unknown</i></u>-unknown-cosmo</code>, but the empty string is what means an unknown architecture to CMake. CMake internals use `if(CMAKE_SYSTEM_PROCESSOR)`, not `if(CMAKE_SYSTEM_PROCESSOR STREQUAL unknown)`.
 
 **Why does `CMAKE_AR` need to be an absolute path?** Unfixed issue. https://gitlab.kitware.com/cmake/cmake/-/issues/18087
 
